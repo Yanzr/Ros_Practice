@@ -1,0 +1,6 @@
+<launch>
+  <node pkg="turtlesim" exec="turtlesim_node"/>
+  <node pkg="turtle_driver" exec="waypoints" output="screen">
+    <param name="patrol" value="true"/>
+  </node>
+</launch>

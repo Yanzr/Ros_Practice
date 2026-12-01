@@ -1,0 +1,8 @@
+cmake_minimum_required(VERSION 3.8)
+project(mobile_lab)
+find_package(ament_cmake REQUIRED)
+install(PROGRAMS scripts/simulator.py DESTINATION lib/${PROJECT_NAME} RENAME simulator)
+install(DIRECTORY launch config DESTINATION share/${PROJECT_NAME})
+install(PROGRAMS scripts/navigator.py DESTINATION lib/${PROJECT_NAME} RENAME navigator)
+install(PROGRAMS scripts/arm.py DESTINATION lib/${PROJECT_NAME} RENAME arm)
+ament_package()

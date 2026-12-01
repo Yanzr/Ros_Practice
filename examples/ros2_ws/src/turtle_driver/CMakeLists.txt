@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.8)
+project(turtle_driver)
+find_package(ament_cmake REQUIRED)
+install(PROGRAMS scripts/circle.py DESTINATION lib/${PROJECT_NAME} RENAME circle)
+install(PROGRAMS scripts/waypoints.py DESTINATION lib/${PROJECT_NAME} RENAME waypoints)
+install(DIRECTORY launch DESTINATION share/${PROJECT_NAME})
+ament_package()
