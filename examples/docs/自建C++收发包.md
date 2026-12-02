@@ -16,7 +16,17 @@ ls chatter_lab
 
 第一次运行 create 时，目标目录 chatter_lab 应还不存在。package.xml 声明包名和依赖。CMakeLists.txt 描述哪些源文件需要编译、链接哪些库、生成的程序安装在哪里。rclcpp 提供 C++ 节点 API，std_msgs 提供字符串消息类型。
 
-用编辑器新建 chatter_lab/src/talker.cpp 和 chatter_lab/src/listener.cpp，先照着本指南开头链接的源码写一遍。然后把生成的 CMakeLists.txt 改成[完成版的内容](../ros2_ws/src/chatter_lab/CMakeLists.txt)。例如 add_executable 把 talker.cpp 构建成 talker，ament_target_dependencies 为这个目标配置依赖，install(TARGETS …) 把程序放到 ROS 2 能找到的位置。
+用编辑器新建 chatter_lab/src/talker.cpp 和 chatter_lab/src/listener.cpp，照着本指南开头链接的源码写一遍。这个练习副本只有两个 C++ 文件。打开刚生成的 CMakeLists.txt，保留已有的 find_package 声明，在最后的 `ament_package()` **前面**加入下面五行。
+
+```cmake
+add_executable(talker src/talker.cpp)
+ament_target_dependencies(talker rclcpp std_msgs)
+add_executable(listener src/listener.cpp)
+ament_target_dependencies(listener rclcpp std_msgs)
+install(TARGETS talker listener DESTINATION lib/${PROJECT_NAME})
+```
+
+每对命令先给一个可执行程序命名、指定它的源码，再告诉构建工具它要用的库。最后一行让安装阶段将两个程序放到包前缀下的 lib/chatter_lab。以后改发送周期，只需改源码、构建并重启发送端。要增加独立的 C 程序或安装 Python 脚本时，再对照[三种语言的完整构建配置](../ros2_ws/src/chatter_lab/CMakeLists.txt)。C 版本从程序入口到退出的细节见 [talker_c 逐行讲义](talker_c逐行讲义.md)。
 
 ## 2　构建并检查产物
 

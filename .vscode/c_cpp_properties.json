@@ -1,0 +1,10 @@
+{
+  "configurations": [
+    {
+      "name": "Ubuntu 22.04 (WSL)",
+      "compilerPath": "/usr/bin/gcc",
+      "compileCommands": "${workspaceFolder}/examples/ros2_ws/build/chatter_lab/compile_commands.json"
+    }
+  ],
+  "version": 4
+}
