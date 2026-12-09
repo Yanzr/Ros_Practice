@@ -1,0 +1,353 @@
+[0.000000] (-) TimerEvent: {}
+[0.000457] (chatter_lab2) JobQueued: {'identifier': 'chatter_lab2', 'dependencies': OrderedDict()}
+[0.001365] (chatter_lab2) JobStarted: {'identifier': 'chatter_lab2'}
+[0.101202] (-) TimerEvent: {}
+[0.202224] (-) TimerEvent: {}
+[0.302996] (-) TimerEvent: {}
+[0.403870] (-) TimerEvent: {}
+[0.504547] (-) TimerEvent: {}
+[0.605532] (-) TimerEvent: {}
+[0.706666] (-) TimerEvent: {}
+[0.810719] (-) TimerEvent: {}
+[0.911504] (-) TimerEvent: {}
+[1.015507] (-) TimerEvent: {}
+[1.116883] (-) TimerEvent: {}
+[1.221123] (-) TimerEvent: {}
+[1.325088] (-) TimerEvent: {}
+[1.429044] (-) TimerEvent: {}
+[1.533422] (-) TimerEvent: {}
+[1.635192] (-) TimerEvent: {}
+[1.737659] (-) TimerEvent: {}
+[1.841048] (-) TimerEvent: {}
+[1.945299] (-) TimerEvent: {}
+[2.049245] (-) TimerEvent: {}
+[2.151534] (-) TimerEvent: {}
+[2.254670] (-) TimerEvent: {}
+[2.355855] (-) TimerEvent: {}
+[2.459327] (-) TimerEvent: {}
+[2.563502] (-) TimerEvent: {}
+[2.665347] (-) TimerEvent: {}
+[2.766455] (-) TimerEvent: {}
+[2.868438] (-) TimerEvent: {}
+[2.969409] (-) TimerEvent: {}
+[3.070487] (-) TimerEvent: {}
+[3.172006] (-) TimerEvent: {}
+[3.273399] (-) TimerEvent: {}
+[3.375194] (-) TimerEvent: {}
+[3.476965] (-) TimerEvent: {}
+[3.579052] (-) TimerEvent: {}
+[3.681038] (-) TimerEvent: {}
+[3.783299] (-) TimerEvent: {}
+[3.885755] (-) TimerEvent: {}
+[3.988383] (-) TimerEvent: {}
+[4.091850] (-) TimerEvent: {}
+[4.195414] (-) TimerEvent: {}
+[4.298638] (-) TimerEvent: {}
+[4.401422] (-) TimerEvent: {}
+[4.507169] (-) TimerEvent: {}
+[4.610372] (-) TimerEvent: {}
+[4.715327] (-) TimerEvent: {}
+[4.821737] (-) TimerEvent: {}
+[4.927977] (-) TimerEvent: {}
+[5.031816] (-) TimerEvent: {}
+[5.137660] (-) TimerEvent: {}
+[5.241398] (-) TimerEvent: {}
+[5.344910] (-) TimerEvent: {}
+[5.450623] (-) TimerEvent: {}
+[5.556561] (-) TimerEvent: {}
+[5.663069] (-) TimerEvent: {}
+[5.768949] (-) TimerEvent: {}
+[5.873111] (-) TimerEvent: {}
+[5.979014] (-) TimerEvent: {}
+[6.084474] (-) TimerEvent: {}
+[6.186119] (-) TimerEvent: {}
+[6.289212] (-) TimerEvent: {}
+[6.392257] (-) TimerEvent: {}
+[6.493894] (-) TimerEvent: {}
+[6.596803] (-) TimerEvent: {}
+[6.700278] (-) TimerEvent: {}
+[6.803884] (-) TimerEvent: {}
+[6.910354] (-) TimerEvent: {}
+[7.013019] (-) TimerEvent: {}
+[7.116090] (-) TimerEvent: {}
+[7.222110] (-) TimerEvent: {}
+[7.328198] (-) TimerEvent: {}
+[7.434722] (-) TimerEvent: {}
+[7.538666] (-) TimerEvent: {}
+[7.641887] (-) TimerEvent: {}
+[7.749199] (-) TimerEvent: {}
+[7.852701] (-) TimerEvent: {}
+[7.959016] (-) TimerEvent: {}
+[8.060087] (-) TimerEvent: {}
+[8.161006] (-) TimerEvent: {}
+[8.262862] (-) TimerEvent: {}
+[8.364548] (-) TimerEvent: {}
+[8.465963] (-) TimerEvent: {}
+[8.567659] (-) TimerEvent: {}
+[8.669621] (-) TimerEvent: {}
+[8.776300] (-) TimerEvent: {}
+[8.878487] (-) TimerEvent: {}
+[8.980459] (-) TimerEvent: {}
+[9.083054] (-) TimerEvent: {}
+[9.184740] (-) TimerEvent: {}
+[9.287247] (-) TimerEvent: {}
+[9.389991] (-) TimerEvent: {}
+[9.493175] (-) TimerEvent: {}
+[9.596739] (-) TimerEvent: {}
+[9.700599] (-) TimerEvent: {}
+[9.804441] (-) TimerEvent: {}
+[9.909285] (-) TimerEvent: {}
+[10.013738] (-) TimerEvent: {}
+[10.115186] (-) TimerEvent: {}
+[10.220250] (-) TimerEvent: {}
+[10.321474] (-) TimerEvent: {}
+[10.426683] (-) TimerEvent: {}
+[10.527968] (-) TimerEvent: {}
+[10.634369] (-) TimerEvent: {}
+[10.740265] (-) TimerEvent: {}
+[10.846343] (-) TimerEvent: {}
+[10.952998] (-) TimerEvent: {}
+[11.059211] (-) TimerEvent: {}
+[11.161439] (-) TimerEvent: {}
+[11.267373] (-) TimerEvent: {}
+[11.373334] (-) TimerEvent: {}
+[11.475813] (-) TimerEvent: {}
+[11.576764] (-) TimerEvent: {}
+[11.678524] (-) TimerEvent: {}
+[11.781107] (-) TimerEvent: {}
+[11.883817] (-) TimerEvent: {}
+[11.984997] (-) TimerEvent: {}
+[12.089507] (-) TimerEvent: {}
+[12.190832] (-) TimerEvent: {}
+[12.294889] (-) TimerEvent: {}
+[12.401147] (-) TimerEvent: {}
+[12.509338] (-) TimerEvent: {}
+[12.616753] (-) TimerEvent: {}
+[12.725204] (-) TimerEvent: {}
+[12.827587] (-) TimerEvent: {}
+[12.932065] (-) TimerEvent: {}
+[13.039172] (-) TimerEvent: {}
+[13.141104] (-) TimerEvent: {}
+[13.242478] (-) TimerEvent: {}
+[13.350327] (-) TimerEvent: {}
+[13.457975] (-) TimerEvent: {}
+[13.566635] (-) TimerEvent: {}
+[13.674660] (-) TimerEvent: {}
+[13.777337] (-) TimerEvent: {}
+[13.884561] (-) TimerEvent: {}
+[13.991666] (-) TimerEvent: {}
+[14.094544] (-) TimerEvent: {}
+[14.201837] (-) TimerEvent: {}
+[14.304690] (-) TimerEvent: {}
+[14.409573] (-) TimerEvent: {}
+[14.514925] (-) TimerEvent: {}
+[14.623061] (-) TimerEvent: {}
+[14.726287] (-) TimerEvent: {}
+[14.834324] (-) TimerEvent: {}
+[14.941925] (-) TimerEvent: {}
+[15.045850] (-) TimerEvent: {}
+[15.147091] (-) TimerEvent: {}
+[15.249785] (-) TimerEvent: {}
+[15.357936] (-) TimerEvent: {}
+[15.465509] (-) TimerEvent: {}
+[15.573133] (-) TimerEvent: {}
+[15.680636] (-) TimerEvent: {}
+[15.784775] (-) TimerEvent: {}
+[15.888573] (-) TimerEvent: {}
+[15.991949] (-) TimerEvent: {}
+[16.096164] (-) TimerEvent: {}
+[16.201397] (-) TimerEvent: {}
+[16.305025] (-) TimerEvent: {}
+[16.412419] (-) TimerEvent: {}
+[16.516303] (-) TimerEvent: {}
+[16.617376] (-) TimerEvent: {}
+[16.720867] (-) TimerEvent: {}
+[16.824332] (-) TimerEvent: {}
+[16.927654] (-) TimerEvent: {}
+[17.031290] (-) TimerEvent: {}
+[17.138923] (-) TimerEvent: {}
+[17.242222] (-) TimerEvent: {}
+[17.349683] (-) TimerEvent: {}
+[17.457327] (-) TimerEvent: {}
+[17.558850] (-) TimerEvent: {}
+[17.662315] (-) TimerEvent: {}
+[17.763445] (-) TimerEvent: {}
+[17.867311] (-) TimerEvent: {}
+[17.974849] (-) TimerEvent: {}
+[18.082688] (-) TimerEvent: {}
+[18.187141] (-) TimerEvent: {}
+[18.294995] (-) TimerEvent: {}
+[18.401987] (-) TimerEvent: {}
+[18.506873] (-) TimerEvent: {}
+[18.611861] (-) TimerEvent: {}
+[18.717801] (-) TimerEvent: {}
+[18.821460] (-) TimerEvent: {}
+[18.927297] (-) TimerEvent: {}
+[19.034849] (-) TimerEvent: {}
+[19.140032] (-) TimerEvent: {}
+[19.247396] (-) TimerEvent: {}
+[19.354937] (-) TimerEvent: {}
+[19.457279] (-) TimerEvent: {}
+[19.565179] (-) TimerEvent: {}
+[19.670966] (-) TimerEvent: {}
+[19.779008] (-) TimerEvent: {}
+[19.881683] (-) TimerEvent: {}
+[19.984761] (-) TimerEvent: {}
+[20.088275] (-) TimerEvent: {}
+[20.196201] (-) TimerEvent: {}
+[20.304617] (-) TimerEvent: {}
+[20.410644] (-) TimerEvent: {}
+[20.517665] (-) TimerEvent: {}
+[20.625317] (-) TimerEvent: {}
+[20.732838] (-) TimerEvent: {}
+[20.836587] (-) TimerEvent: {}
+[20.944423] (-) TimerEvent: {}
+[21.051777] (-) TimerEvent: {}
+[21.153504] (-) TimerEvent: {}
+[21.261294] (-) TimerEvent: {}
+[21.369609] (-) TimerEvent: {}
+[21.477806] (-) TimerEvent: {}
+[21.584586] (-) TimerEvent: {}
+[21.692633] (-) TimerEvent: {}
+[21.794068] (-) TimerEvent: {}
+[21.902731] (-) TimerEvent: {}
+[22.005483] (-) TimerEvent: {}
+[22.113018] (-) TimerEvent: {}
+[22.218686] (-) TimerEvent: {}
+[22.326735] (-) TimerEvent: {}
+[22.436795] (-) TimerEvent: {}
+[22.545408] (-) TimerEvent: {}
+[22.654152] (-) TimerEvent: {}
+[22.755260] (-) TimerEvent: {}
+[22.860264] (-) TimerEvent: {}
+[22.968016] (-) TimerEvent: {}
+[23.075644] (-) TimerEvent: {}
+[23.179699] (-) TimerEvent: {}
+[23.286804] (-) TimerEvent: {}
+[23.394846] (-) TimerEvent: {}
+[23.503587] (-) TimerEvent: {}
+[23.610091] (-) TimerEvent: {}
+[23.717455] (-) TimerEvent: {}
+[23.824517] (-) TimerEvent: {}
+[23.931210] (-) TimerEvent: {}
+[24.038491] (-) TimerEvent: {}
+[24.146865] (-) TimerEvent: {}
+[24.254774] (-) TimerEvent: {}
+[24.362174] (-) TimerEvent: {}
+[24.469566] (-) TimerEvent: {}
+[24.577717] (-) TimerEvent: {}
+[24.686296] (-) TimerEvent: {}
+[24.791218] (-) TimerEvent: {}
+[24.898378] (-) TimerEvent: {}
+[25.003467] (-) TimerEvent: {}
+[25.108659] (-) TimerEvent: {}
+[25.214554] (-) TimerEvent: {}
+[25.322961] (-) TimerEvent: {}
+[25.430611] (-) TimerEvent: {}
+[25.538723] (-) TimerEvent: {}
+[25.647864] (-) TimerEvent: {}
+[25.755029] (-) TimerEvent: {}
+[25.856238] (-) TimerEvent: {}
+[25.960809] (-) TimerEvent: {}
+[26.062501] (-) TimerEvent: {}
+[26.168056] (-) TimerEvent: {}
+[26.270631] (-) TimerEvent: {}
+[26.378687] (-) TimerEvent: {}
+[26.479684] (-) TimerEvent: {}
+[26.582817] (-) TimerEvent: {}
+[26.685626] (-) TimerEvent: {}
+[26.791261] (-) TimerEvent: {}
+[26.898891] (-) TimerEvent: {}
+[27.001136] (-) TimerEvent: {}
+[27.106058] (-) TimerEvent: {}
+[27.212927] (-) TimerEvent: {}
+[27.316303] (-) TimerEvent: {}
+[27.424731] (-) TimerEvent: {}
+[27.529321] (-) TimerEvent: {}
+[27.636186] (-) TimerEvent: {}
+[27.739536] (-) TimerEvent: {}
+[27.843672] (-) TimerEvent: {}
+[27.951263] (-) TimerEvent: {}
+[28.055211] (-) TimerEvent: {}
+[28.162217] (-) TimerEvent: {}
+[28.270136] (-) TimerEvent: {}
+[28.374730] (-) TimerEvent: {}
+[28.478026] (-) TimerEvent: {}
+[28.585444] (-) TimerEvent: {}
+[28.693523] (-) TimerEvent: {}
+[28.799189] (-) TimerEvent: {}
+[28.903210] (-) TimerEvent: {}
+[29.010497] (-) TimerEvent: {}
+[29.118630] (-) TimerEvent: {}
+[29.227977] (-) TimerEvent: {}
+[29.329856] (-) TimerEvent: {}
+[29.437389] (-) TimerEvent: {}
+[29.544525] (-) TimerEvent: {}
+[29.650663] (-) TimerEvent: {}
+[29.756118] (-) TimerEvent: {}
+[29.860051] (-) TimerEvent: {}
+[29.962647] (-) TimerEvent: {}
+[30.056552] (chatter_lab2) JobProgress: {'identifier': 'chatter_lab2', 'progress': 'cmake'}
+[30.063029] (-) TimerEvent: {}
+[30.073003] (chatter_lab2) JobProgress: {'identifier': 'chatter_lab2', 'progress': 'build'}
+[30.077571] (chatter_lab2) Command: {'cmd': ['/usr/bin/cmake', '--build', '/mnt/d/Project/Linux/ROS入门/projects/first_ros_ws/src/build/chatter_lab2', '--', '-j20', '-l20'], 'cwd': '/mnt/d/Project/Linux/ROS入门/projects/first_ros_ws/src/build/chatter_lab2', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('VSCODE_CWD', '/mnt/d/VSCODE/Microsoft VS Code'), ('VSCODE_ESM_ENTRYPOINT', 'vs/workbench/api/node/extensionHostProcess'), ('CODEX_CI', '1'), ('USER', 'yanzr'), ('CODEX_INTERNAL_ORIGINATOR_OVERRIDE', 'codex_vscode'), ('VSCODE_NLS_CONFIG', '{"userLocale":"zh-cn","osLocale":"zh-cn","resolvedLanguage":"zh-cn","defaultMessagesFile":"/home/yanzr/.vscode-server/bin/fd90a6deb021003d28f232fd2199a70348aa3d28/out/nls.messages.json","languagePack":{"translationsConfigFile":"/home/yanzr/.vscode-server/data/clp/75539731208fa508a5b042c8fe051beb.zh-cn/tcf.json","messagesFile":"/home/yanzr/.vscode-server/data/clp/75539731208fa508a5b042c8fe051beb.zh-cn/a7fcf374f42155c6c4da7ff8832938aa35b7c6008c21d2f83526458f1b2d78cc/nls.messages.json","corruptMarkerFile":"/home/yanzr/.vscode-server/data/clp/75539731208fa508a5b042c8fe051beb.zh-cn/corrupted.info"},"locale":"zh-cn","availableLanguages":{"*":"zh-cn"},"_languagePackId":"75539731208fa508a5b042c8fe051beb.zh-cn","_languagePackSupport":true,"_translationsConfigFile":"/home/yanzr/.vscode-server/data/clp/75539731208fa508a5b042c8fe051beb.zh-cn/tcf.json","_cacheRoot":"/home/yanzr/.vscode-server/data/clp/75539731208fa508a5b042c8fe051beb.zh-cn","_resolvedLanguagePackCoreLocation":"/home/yanzr/.vscode-server/data/clp/75539731208fa508a5b042c8fe051beb.zh-cn/a7fcf374f42155c6c4da7ff8832938aa35b7c6008c21d2f83526458f1b2d78cc","_corruptedFile":"/home/yanzr/.vscode-server/data/clp/75539731208fa508a5b042c8fe051beb.zh-cn/corrupted.info"}'), ('VSCODE_WSL_EXT_LOCATION', '/mnt/c/Users/Yanzr/.vscode/extensions/ms-vscode-remote.remote-wsl-1.104.7'), ('VSCODE_HANDLES_UNCAUGHT_ERRORS', 'true'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'update-motd'), ('HOME', '/home/yanzr'), ('OLDPWD', '/mnt/d/Project/Linux/ROS入门'), ('VSCODE_RECONNECTION_GRACE_TIME', '10800000'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-696207df-b3cf-4133-88ee-846360b807ac.sock'), ('ROS_PYTHON_VERSION', '3'), ('PAGER', 'cat'), ('LC_CTYPE', 'C.UTF-8'), ('NO_COLOR', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', ''), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('VSCODE_L10N_BUNDLE_LOCATION', 'vscode-local:/c%3A/Users/Yanzr/.vscode/extensions/ms-ceintl.vscode-language-pack-zh-hans-1.148.2026120321/translations/extensions/vscode.json-language-features.i18n.json'), ('CODEX_PERMISSION_PROFILE', ':workspace'), ('CODEX_TOOL_CALL_ID', 'exec-3a7fa056-0af2-45d6-bb14-c5d4ff3a787b'), ('APPLICATION_INSIGHTS_NO_STATSBEAT', 'true'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'yanzr'), ('NAME', 'Code'), ('WSL_INTEROP', '/run/WSL/509_interop'), ('VSCODE_HANDLES_SIGPIPE', 'true'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('CODEX_APPLY_PATCH_PRESERVE_LINE_ENDINGS', '1'), ('RUST_LOG', 'warn'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/yanzr/.codex/tmp/arg0-linux/codex-arg0i2jxtz:/home/yanzr/.vscode-server/bin/fd90a6deb021003d28f232fd2199a70348aa3d28/bin/remote-cli:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Program Files/Zulu/zulu-21-jre/bin/:/mnt/c/Program Files/Eclipse Adoptium/jre-21.0.13.10002-hotspot/bin:/mnt/c/Windows/system32:/mnt/c/Windows:/mnt/c/Windows/System32/Wbem:/mnt/c/Windows/System32/WindowsPowerShell/v1.0/:/mnt/c/Windows/System32/OpenSSH/:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR:/mnt/c/Program Files/dotnet/:/mnt/d/matlab/Matlab Data/runtime/win64:/mnt/d/matlab/Matlab Data/bin:/mnt/d/Git/Git/cmd:/mnt/d/Nodejs/:/mnt/c/Users/Yanzr:/mnt/c/Program Files/WSL/:/mnt/d/VoiceStudio/resources/cli:/mnt/c/Users/Yanzr/AppData/Local/Microsoft/WindowsApps:/mnt/d/VSCODE/Microsoft VS Code/bin:/mnt/c/Users/Yanzr/AppData/Roaming/npm:/mnt/c/Users/Yanzr:/mnt/c/Users/Yanzr/.local/bin:/mnt/c/Users/Yanzr/AppData/Roaming/uv/python/cpython-3.12.15-windows-x86_64-none/python.exe:/mnt/c/Users/Yanzr/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts:/mnt/c/Users/Yanzr/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand:/mnt/d/VSCODE/Microsoft VS Code/bin/copilot-shim:/snap/bin:/home/yanzr/.vscode-server/extensions/openai.chatgpt-26.1204.51411-linux-x64/bin/linux-x86_64'), ('CODEX_VERSION', '0.176.0-alpha.10'), ('CODEX_SESSION_ID', '01a259e3-ba10-7331-9f68-398c5c0a6182'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('CODEX_SANDBOX_NETWORK_DISABLED', '1'), ('LANG', 'C.UTF-8'), ('GH_PAGER', 'cat'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('ELECTRON_RUN_AS_NODE', '1'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CODEX_THREAD_ID', '01a259e3-ba10-7331-9f68-398c5c0a6182'), ('GIT_PAGER', 'cat'), ('PWD', '/mnt/d/Project/Linux/ROS入门/projects/first_ros_ws/src/build/chatter_lab2'), ('LC_ALL', 'C.UTF-8'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('WSLENV', 'ELECTRON_RUN_AS_NODE/w:'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[30.163537] (-) TimerEvent: {}
+[30.189053] (chatter_lab2) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.15 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[30.268044] (-) TimerEvent: {}
+[30.332962] (chatter_lab2) StdoutLine: {'line': b'-- Found rclpy: 3.3.22 (/opt/ros/humble/share/rclpy/cmake)\n'}
+[30.334759] (chatter_lab2) StdoutLine: {'line': b'-- Found std_msgs: 4.9.2 (/opt/ros/humble/share/std_msgs/cmake)\n'}
+[30.368249] (-) TimerEvent: {}
+[30.467340] (chatter_lab2) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.10 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[30.469297] (-) TimerEvent: {}
+[30.470102] (chatter_lab2) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.10 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[30.479424] (chatter_lab2) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.10 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[30.496053] (chatter_lab2) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[30.512464] (chatter_lab2) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[30.571617] (-) TimerEvent: {}
+[30.678899] (-) TimerEvent: {}
+[30.787468] (-) TimerEvent: {}
+[30.809239] (chatter_lab2) StdoutLine: {'line': b'-- Configuring done\n'}
+[30.892722] (-) TimerEvent: {}
+[30.999923] (-) TimerEvent: {}
+[31.060692] (chatter_lab2) StdoutLine: {'line': b'-- Generating done\n'}
+[31.102119] (-) TimerEvent: {}
+[31.179350] (chatter_lab2) StdoutLine: {'line': b'-- Build files have been written to: /mnt/d/Project/Linux/ROS\xe5\x85\xa5\xe9\x97\xa8/projects/first_ros_ws/src/build/chatter_lab2\n'}
+[31.195834] (chatter_lab2) StderrLine: {'line': b"gmake[1]: Warning: File 'CMakeFiles/Makefile2' has modification time 0.61 s in the future\n"}
+[31.197390] (chatter_lab2) StderrLine: {'line': b'gmake[1]: warning:  Clock skew detected.  Your build may be incomplete.\n'}
+[31.202479] (-) TimerEvent: {}
+[31.205145] (chatter_lab2) CommandEnded: {'returncode': 0}
+[31.218751] (chatter_lab2) JobProgress: {'identifier': 'chatter_lab2', 'progress': 'install'}
+[31.229895] (chatter_lab2) Command: {'cmd': ['/usr/bin/cmake', '--install', '/mnt/d/Project/Linux/ROS入门/projects/first_ros_ws/src/build/chatter_lab2'], 'cwd': '/mnt/d/Project/Linux/ROS入门/projects/first_ros_ws/src/build/chatter_lab2', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('VSCODE_CWD', '/mnt/d/VSCODE/Microsoft VS Code'), ('VSCODE_ESM_ENTRYPOINT', 'vs/workbench/api/node/extensionHostProcess'), ('CODEX_CI', '1'), ('USER', 'yanzr'), ('CODEX_INTERNAL_ORIGINATOR_OVERRIDE', 'codex_vscode'), ('VSCODE_NLS_CONFIG', '{"userLocale":"zh-cn","osLocale":"zh-cn","resolvedLanguage":"zh-cn","defaultMessagesFile":"/home/yanzr/.vscode-server/bin/fd90a6deb021003d28f232fd2199a70348aa3d28/out/nls.messages.json","languagePack":{"translationsConfigFile":"/home/yanzr/.vscode-server/data/clp/75539731208fa508a5b042c8fe051beb.zh-cn/tcf.json","messagesFile":"/home/yanzr/.vscode-server/data/clp/75539731208fa508a5b042c8fe051beb.zh-cn/a7fcf374f42155c6c4da7ff8832938aa35b7c6008c21d2f83526458f1b2d78cc/nls.messages.json","corruptMarkerFile":"/home/yanzr/.vscode-server/data/clp/75539731208fa508a5b042c8fe051beb.zh-cn/corrupted.info"},"locale":"zh-cn","availableLanguages":{"*":"zh-cn"},"_languagePackId":"75539731208fa508a5b042c8fe051beb.zh-cn","_languagePackSupport":true,"_translationsConfigFile":"/home/yanzr/.vscode-server/data/clp/75539731208fa508a5b042c8fe051beb.zh-cn/tcf.json","_cacheRoot":"/home/yanzr/.vscode-server/data/clp/75539731208fa508a5b042c8fe051beb.zh-cn","_resolvedLanguagePackCoreLocation":"/home/yanzr/.vscode-server/data/clp/75539731208fa508a5b042c8fe051beb.zh-cn/a7fcf374f42155c6c4da7ff8832938aa35b7c6008c21d2f83526458f1b2d78cc","_corruptedFile":"/home/yanzr/.vscode-server/data/clp/75539731208fa508a5b042c8fe051beb.zh-cn/corrupted.info"}'), ('VSCODE_WSL_EXT_LOCATION', '/mnt/c/Users/Yanzr/.vscode/extensions/ms-vscode-remote.remote-wsl-1.104.7'), ('VSCODE_HANDLES_UNCAUGHT_ERRORS', 'true'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'update-motd'), ('HOME', '/home/yanzr'), ('OLDPWD', '/mnt/d/Project/Linux/ROS入门'), ('VSCODE_RECONNECTION_GRACE_TIME', '10800000'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-696207df-b3cf-4133-88ee-846360b807ac.sock'), ('ROS_PYTHON_VERSION', '3'), ('PAGER', 'cat'), ('LC_CTYPE', 'C.UTF-8'), ('NO_COLOR', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', ''), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('VSCODE_L10N_BUNDLE_LOCATION', 'vscode-local:/c%3A/Users/Yanzr/.vscode/extensions/ms-ceintl.vscode-language-pack-zh-hans-1.148.2026120321/translations/extensions/vscode.json-language-features.i18n.json'), ('CODEX_PERMISSION_PROFILE', ':workspace'), ('CODEX_TOOL_CALL_ID', 'exec-3a7fa056-0af2-45d6-bb14-c5d4ff3a787b'), ('APPLICATION_INSIGHTS_NO_STATSBEAT', 'true'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'yanzr'), ('NAME', 'Code'), ('WSL_INTEROP', '/run/WSL/509_interop'), ('VSCODE_HANDLES_SIGPIPE', 'true'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('CODEX_APPLY_PATCH_PRESERVE_LINE_ENDINGS', '1'), ('RUST_LOG', 'warn'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/yanzr/.codex/tmp/arg0-linux/codex-arg0i2jxtz:/home/yanzr/.vscode-server/bin/fd90a6deb021003d28f232fd2199a70348aa3d28/bin/remote-cli:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Program Files/Zulu/zulu-21-jre/bin/:/mnt/c/Program Files/Eclipse Adoptium/jre-21.0.13.10002-hotspot/bin:/mnt/c/Windows/system32:/mnt/c/Windows:/mnt/c/Windows/System32/Wbem:/mnt/c/Windows/System32/WindowsPowerShell/v1.0/:/mnt/c/Windows/System32/OpenSSH/:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR:/mnt/c/Program Files/dotnet/:/mnt/d/matlab/Matlab Data/runtime/win64:/mnt/d/matlab/Matlab Data/bin:/mnt/d/Git/Git/cmd:/mnt/d/Nodejs/:/mnt/c/Users/Yanzr:/mnt/c/Program Files/WSL/:/mnt/d/VoiceStudio/resources/cli:/mnt/c/Users/Yanzr/AppData/Local/Microsoft/WindowsApps:/mnt/d/VSCODE/Microsoft VS Code/bin:/mnt/c/Users/Yanzr/AppData/Roaming/npm:/mnt/c/Users/Yanzr:/mnt/c/Users/Yanzr/.local/bin:/mnt/c/Users/Yanzr/AppData/Roaming/uv/python/cpython-3.12.15-windows-x86_64-none/python.exe:/mnt/c/Users/Yanzr/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts:/mnt/c/Users/Yanzr/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand:/mnt/d/VSCODE/Microsoft VS Code/bin/copilot-shim:/snap/bin:/home/yanzr/.vscode-server/extensions/openai.chatgpt-26.1204.51411-linux-x64/bin/linux-x86_64'), ('CODEX_VERSION', '0.176.0-alpha.10'), ('CODEX_SESSION_ID', '01a259e3-ba10-7331-9f68-398c5c0a6182'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('CODEX_SANDBOX_NETWORK_DISABLED', '1'), ('LANG', 'C.UTF-8'), ('GH_PAGER', 'cat'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('ELECTRON_RUN_AS_NODE', '1'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CODEX_THREAD_ID', '01a259e3-ba10-7331-9f68-398c5c0a6182'), ('GIT_PAGER', 'cat'), ('PWD', '/mnt/d/Project/Linux/ROS入门/projects/first_ros_ws/src/build/chatter_lab2'), ('LC_ALL', 'C.UTF-8'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('WSLENV', 'ELECTRON_RUN_AS_NODE/w:'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[31.237042] (chatter_lab2) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[31.250901] (chatter_lab2) StdoutLine: {'line': b'-- Installing: /mnt/d/Project/Linux/ROS\xe5\x85\xa5\xe9\x97\xa8/projects/first_ros_ws/src/install/chatter_lab2/lib/chatter_lab2/talker_py\n'}
+[31.305710] (chatter_lab2) StdoutLine: {'line': b'-- Up-to-date: /mnt/d/Project/Linux/ROS\xe5\x85\xa5\xe9\x97\xa8/projects/first_ros_ws/src/install/chatter_lab2/lib/chatter_lab2/listener_py\n'}
+[31.307343] (-) TimerEvent: {}
+[31.331506] (chatter_lab2) StdoutLine: {'line': b'-- Up-to-date: /mnt/d/Project/Linux/ROS\xe5\x85\xa5\xe9\x97\xa8/projects/first_ros_ws/src/install/chatter_lab2/share/ament_index/resource_index/package_run_dependencies/chatter_lab2\n'}
+[31.360006] (chatter_lab2) StdoutLine: {'line': b'-- Installing: /mnt/d/Project/Linux/ROS\xe5\x85\xa5\xe9\x97\xa8/projects/first_ros_ws/src/install/chatter_lab2/share/ament_index/resource_index/parent_prefix_path/chatter_lab2\n'}
+[31.411183] (-) TimerEvent: {}
+[31.436217] (chatter_lab2) StdoutLine: {'line': b'-- Up-to-date: /mnt/d/Project/Linux/ROS\xe5\x85\xa5\xe9\x97\xa8/projects/first_ros_ws/src/install/chatter_lab2/share/chatter_lab2/environment/ament_prefix_path.sh\n'}
+[31.456841] (chatter_lab2) StdoutLine: {'line': b'-- Installing: /mnt/d/Project/Linux/ROS\xe5\x85\xa5\xe9\x97\xa8/projects/first_ros_ws/src/install/chatter_lab2/share/chatter_lab2/environment/ament_prefix_path.dsv\n'}
+[31.513312] (-) TimerEvent: {}
+[31.513876] (chatter_lab2) StdoutLine: {'line': b'-- Up-to-date: /mnt/d/Project/Linux/ROS\xe5\x85\xa5\xe9\x97\xa8/projects/first_ros_ws/src/install/chatter_lab2/share/chatter_lab2/environment/path.sh\n'}
+[31.531724] (chatter_lab2) StdoutLine: {'line': b'-- Installing: /mnt/d/Project/Linux/ROS\xe5\x85\xa5\xe9\x97\xa8/projects/first_ros_ws/src/install/chatter_lab2/share/chatter_lab2/environment/path.dsv\n'}
+[31.585881] (chatter_lab2) StdoutLine: {'line': b'-- Up-to-date: /mnt/d/Project/Linux/ROS\xe5\x85\xa5\xe9\x97\xa8/projects/first_ros_ws/src/install/chatter_lab2/share/chatter_lab2/local_setup.bash\n'}
+[31.602838] (chatter_lab2) StdoutLine: {'line': b'-- Up-to-date: /mnt/d/Project/Linux/ROS\xe5\x85\xa5\xe9\x97\xa8/projects/first_ros_ws/src/install/chatter_lab2/share/chatter_lab2/local_setup.sh\n'}
+[31.613954] (-) TimerEvent: {}
+[31.620998] (chatter_lab2) StdoutLine: {'line': b'-- Up-to-date: /mnt/d/Project/Linux/ROS\xe5\x85\xa5\xe9\x97\xa8/projects/first_ros_ws/src/install/chatter_lab2/share/chatter_lab2/local_setup.zsh\n'}
+[31.639861] (chatter_lab2) StdoutLine: {'line': b'-- Installing: /mnt/d/Project/Linux/ROS\xe5\x85\xa5\xe9\x97\xa8/projects/first_ros_ws/src/install/chatter_lab2/share/chatter_lab2/local_setup.dsv\n'}
+[31.696135] (chatter_lab2) StdoutLine: {'line': b'-- Installing: /mnt/d/Project/Linux/ROS\xe5\x85\xa5\xe9\x97\xa8/projects/first_ros_ws/src/install/chatter_lab2/share/chatter_lab2/package.dsv\n'}
+[31.714355] (-) TimerEvent: {}
+[31.763490] (chatter_lab2) StdoutLine: {'line': b'-- Up-to-date: /mnt/d/Project/Linux/ROS\xe5\x85\xa5\xe9\x97\xa8/projects/first_ros_ws/src/install/chatter_lab2/share/ament_index/resource_index/packages/chatter_lab2\n'}
+[31.782926] (chatter_lab2) StdoutLine: {'line': b'-- Up-to-date: /mnt/d/Project/Linux/ROS\xe5\x85\xa5\xe9\x97\xa8/projects/first_ros_ws/src/install/chatter_lab2/share/chatter_lab2/cmake/chatter_lab2Config.cmake\n'}
+[31.797571] (chatter_lab2) StdoutLine: {'line': b'-- Up-to-date: /mnt/d/Project/Linux/ROS\xe5\x85\xa5\xe9\x97\xa8/projects/first_ros_ws/src/install/chatter_lab2/share/chatter_lab2/cmake/chatter_lab2Config-version.cmake\n'}
+[31.814659] (chatter_lab2) StdoutLine: {'line': b'-- Up-to-date: /mnt/d/Project/Linux/ROS\xe5\x85\xa5\xe9\x97\xa8/projects/first_ros_ws/src/install/chatter_lab2/share/chatter_lab2/package.xml\n'}
+[31.816246] (-) TimerEvent: {}
+[31.823860] (chatter_lab2) CommandEnded: {'returncode': 0}
+[31.921492] (-) TimerEvent: {}
+[32.030209] (-) TimerEvent: {}
+[32.139878] (-) TimerEvent: {}
+[32.248877] (-) TimerEvent: {}
+[32.357778] (-) TimerEvent: {}
+[32.466642] (-) TimerEvent: {}
+[32.482753] (chatter_lab2) JobEnded: {'identifier': 'chatter_lab2', 'rc': 0}
+[32.493773] (-) EventReactorShutdown: {}

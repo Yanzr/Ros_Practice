@@ -1,0 +1,8 @@
+source;share/chatter_lab/hook/cmake_prefix_path.ps1
+source;share/chatter_lab/hook/cmake_prefix_path.dsv
+source;share/chatter_lab/hook/cmake_prefix_path.sh
+source;share/chatter_lab/local_setup.bash
+source;share/chatter_lab/local_setup.dsv
+source;share/chatter_lab/local_setup.ps1
+source;share/chatter_lab/local_setup.sh
+source;share/chatter_lab/local_setup.zsh

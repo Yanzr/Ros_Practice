@@ -1,0 +1,28 @@
+<sdf version="1.6"><world name="practice">
+  <gravity>0 0 -9.81</gravity>
+  <light name="sun" type="directional"><pose>0 0 5 0 0 0</pose><direction>-0.4 0.1 -1</direction><diffuse>1 1 1 1</diffuse></light>
+  <model name="floor"><static>true</static><pose>0 0 -0.05 0 0 0</pose><link name="body">
+    <collision name="collision"><geometry><box><size>10 8 0.1</size></box></geometry></collision>
+    <visual name="visual"><geometry><box><size>10 8 0.1</size></box></geometry></visual>
+  </link></model>
+  <model name="north"><static>true</static><pose>0 3 0.25 0 0 0</pose><link name="body">
+    <collision name="collision"><geometry><box><size>8 0.1 0.5</size></box></geometry></collision>
+    <visual name="visual"><geometry><box><size>8 0.1 0.5</size></box></geometry></visual>
+  </link></model>
+  <model name="south"><static>true</static><pose>0 -3 0.25 0 0 0</pose><link name="body">
+    <collision name="collision"><geometry><box><size>8 0.1 0.5</size></box></geometry></collision>
+    <visual name="visual"><geometry><box><size>8 0.1 0.5</size></box></geometry></visual>
+  </link></model>
+  <model name="east"><static>true</static><pose>4 0 0.25 0 0 0</pose><link name="body">
+    <collision name="collision"><geometry><box><size>0.1 6 0.5</size></box></geometry></collision>
+    <visual name="visual"><geometry><box><size>0.1 6 0.5</size></box></geometry></visual>
+  </link></model>
+  <model name="west"><static>true</static><pose>-4 0 0.25 0 0 0</pose><link name="body">
+    <collision name="collision"><geometry><box><size>0.1 6 0.5</size></box></geometry></collision>
+    <visual name="visual"><geometry><box><size>0.1 6 0.5</size></box></geometry></visual>
+  </link></model>
+  <model name="barrier"><static>true</static><pose>2 -1.5 0.25 0 0 0</pose><link name="body">
+    <collision name="collision"><geometry><box><size>0.1 1 0.5</size></box></geometry></collision>
+    <visual name="visual"><geometry><box><size>0.1 1 0.5</size></box></geometry></visual>
+  </link></model>
+</world></sdf>

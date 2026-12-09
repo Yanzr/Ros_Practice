@@ -1,0 +1,97 @@
+[0.393s] Invoking command in '/mnt/d/Project/Linux/ROS入门/examples/ros2_ws/src/build/chatter_lab': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /mnt/d/Project/Linux/ROS入门/examples/ros2_ws/src/chatter_lab -DCMAKE_INSTALL_PREFIX=/mnt/d/Project/Linux/ROS入门/examples/ros2_ws/src/install/chatter_lab
+[0.762s] -- The C compiler identification is GNU 11.4.0
+[1.187s] -- The CXX compiler identification is GNU 11.4.0
+[1.481s] -- Detecting C compiler ABI info
+[1.970s] -- Detecting C compiler ABI info - done
+[1.991s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.992s] -- Detecting C compile features
+[1.995s] -- Detecting C compile features - done
+[2.042s] -- Detecting CXX compiler ABI info
+[2.531s] -- Detecting CXX compiler ABI info - done
+[2.551s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[2.555s] -- Detecting CXX compile features
+[2.558s] -- Detecting CXX compile features - done
+[2.676s] -- Found ament_cmake: 1.3.15 (/opt/ros/humble/share/ament_cmake/cmake)
+[2.917s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[4.044s] -- Found rclcpp: 16.0.23 (/opt/ros/humble/share/rclcpp/cmake)
+[4.954s] -- Found rosidl_generator_c: 3.1.10 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[5.096s] -- Found rosidl_adapter: 3.1.10 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[5.247s] -- Found rosidl_generator_cpp: 3.1.10 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[5.414s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[5.707s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[6.557s] -- Found rmw_implementation_cmake: 6.1.4 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[6.642s] -- Found rmw_fastrtps_cpp: 6.2.11 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[7.706s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[8.387s] -- Found FastRTPS: /opt/ros/humble/include  
+[9.428s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[9.689s] -- Looking for pthread.h
+[10.122s] -- Looking for pthread.h - found
+[10.129s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[10.548s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[10.552s] -- Found Threads: TRUE  
+[11.185s] -- Configuring done
+[11.610s] -- Generating done
+[11.847s] -- Build files have been written to: /mnt/d/Project/Linux/ROS入门/examples/ros2_ws/src/build/chatter_lab
+[11.855s] Invoked command in '/mnt/d/Project/Linux/ROS入门/examples/ros2_ws/src/build/chatter_lab' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /mnt/d/Project/Linux/ROS入门/examples/ros2_ws/src/chatter_lab -DCMAKE_INSTALL_PREFIX=/mnt/d/Project/Linux/ROS入门/examples/ros2_ws/src/install/chatter_lab
+[11.862s] Invoking command in '/mnt/d/Project/Linux/ROS入门/examples/ros2_ws/src/build/chatter_lab': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /mnt/d/Project/Linux/ROS入门/examples/ros2_ws/src/build/chatter_lab -- -j20 -l20
+[11.873s] gmake: Warning: File 'Makefile' has modification time 1.8 s in the future
+[11.938s] gmake[1]: Warning: File 'CMakeFiles/Makefile2' has modification time 1.8 s in the future
+[11.949s] gmake[2]: Warning: File 'CMakeFiles/talker_c.dir/flags.make' has modification time 1.6 s in the future
+[11.951s] gmake[2]: Warning: File 'CMakeFiles/talker.dir/flags.make' has modification time 1.6 s in the future
+[11.953s] gmake[2]: Warning: File 'CMakeFiles/listener_c.dir/flags.make' has modification time 1.7 s in the future
+[11.955s] gmake[2]: Warning: File 'CMakeFiles/listener.dir/flags.make' has modification time 1.6 s in the future
+[11.968s] gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[11.969s] gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[11.972s] gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[11.974s] gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[11.978s] gmake[2]: Warning: File 'CMakeFiles/talker.dir/flags.make' has modification time 1.5 s in the future
+[11.980s] gmake[2]: Warning: File 'CMakeFiles/listener_c.dir/flags.make' has modification time 1.7 s in the future
+[11.982s] gmake[2]: Warning: File 'CMakeFiles/talker_c.dir/flags.make' has modification time 1.6 s in the future
+[11.983s] gmake[2]: Warning: File 'CMakeFiles/listener.dir/flags.make' has modification time 1.6 s in the future
+[12.000s] [ 50%] [32mBuilding C object CMakeFiles/talker_c.dir/src/talker_c.c.o[0m
+[12.002s] [ 50%] [32mBuilding CXX object CMakeFiles/talker.dir/src/talker.cpp.o[0m
+[12.004s] [ 50%] [32mBuilding CXX object CMakeFiles/listener.dir/src/listener.cpp.o[0m
+[12.007s] [ 50%] [32mBuilding C object CMakeFiles/listener_c.dir/src/listener_c.c.o[0m
+[12.094s] [ 75%] [32m[1mLinking C executable talker_c[0m
+[12.095s] [ 75%] [32m[1mLinking C executable listener_c[0m
+[12.332s] gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[12.334s] gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[12.348s] [ 75%] Built target talker_c
+[12.350s] [ 75%] Built target listener_c
+[15.668s] [ 87%] [32m[1mLinking CXX executable talker[0m
+[16.701s] gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[16.714s] [ 87%] Built target talker
+[18.837s] [100%] [32m[1mLinking CXX executable listener[0m
+[21.517s] gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[21.531s] [100%] Built target listener
+[21.532s] gmake[1]: warning:  Clock skew detected.  Your build may be incomplete.
+[21.564s] gmake: warning:  Clock skew detected.  Your build may be incomplete.
+[21.566s] Invoked command in '/mnt/d/Project/Linux/ROS入门/examples/ros2_ws/src/build/chatter_lab' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /mnt/d/Project/Linux/ROS入门/examples/ros2_ws/src/build/chatter_lab -- -j20 -l20
+[21.582s] Invoking command in '/mnt/d/Project/Linux/ROS入门/examples/ros2_ws/src/build/chatter_lab': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /mnt/d/Project/Linux/ROS入门/examples/ros2_ws/src/build/chatter_lab
+[21.590s] -- Install configuration: ""
+[21.604s] -- Installing: /mnt/d/Project/Linux/ROS入门/examples/ros2_ws/src/install/chatter_lab/lib/chatter_lab/talker
+[21.736s] -- Set runtime path of "/mnt/d/Project/Linux/ROS入门/examples/ros2_ws/src/install/chatter_lab/lib/chatter_lab/talker" to ""
+[21.750s] -- Installing: /mnt/d/Project/Linux/ROS入门/examples/ros2_ws/src/install/chatter_lab/lib/chatter_lab/listener
+[22.117s] -- Set runtime path of "/mnt/d/Project/Linux/ROS入门/examples/ros2_ws/src/install/chatter_lab/lib/chatter_lab/listener" to ""
+[22.132s] -- Installing: /mnt/d/Project/Linux/ROS入门/examples/ros2_ws/src/install/chatter_lab/lib/chatter_lab/talker_c
+[22.218s] -- Set runtime path of "/mnt/d/Project/Linux/ROS入门/examples/ros2_ws/src/install/chatter_lab/lib/chatter_lab/talker_c" to ""
+[22.234s] -- Installing: /mnt/d/Project/Linux/ROS入门/examples/ros2_ws/src/install/chatter_lab/lib/chatter_lab/listener_c
+[22.319s] -- Set runtime path of "/mnt/d/Project/Linux/ROS入门/examples/ros2_ws/src/install/chatter_lab/lib/chatter_lab/listener_c" to ""
+[22.336s] -- Installing: /mnt/d/Project/Linux/ROS入门/examples/ros2_ws/src/install/chatter_lab/lib/chatter_lab/talker_py
+[22.395s] -- Installing: /mnt/d/Project/Linux/ROS入门/examples/ros2_ws/src/install/chatter_lab/lib/chatter_lab/listener_py
+[22.469s] -- Installing: /mnt/d/Project/Linux/ROS入门/examples/ros2_ws/src/install/chatter_lab/share/ament_index/resource_index/package_run_dependencies/chatter_lab
+[22.563s] -- Installing: /mnt/d/Project/Linux/ROS入门/examples/ros2_ws/src/install/chatter_lab/share/ament_index/resource_index/parent_prefix_path/chatter_lab
+[22.638s] -- Installing: /mnt/d/Project/Linux/ROS入门/examples/ros2_ws/src/install/chatter_lab/share/chatter_lab/environment/ament_prefix_path.sh
+[22.686s] -- Installing: /mnt/d/Project/Linux/ROS入门/examples/ros2_ws/src/install/chatter_lab/share/chatter_lab/environment/ament_prefix_path.dsv
+[22.731s] -- Installing: /mnt/d/Project/Linux/ROS入门/examples/ros2_ws/src/install/chatter_lab/share/chatter_lab/environment/path.sh
+[22.778s] -- Installing: /mnt/d/Project/Linux/ROS入门/examples/ros2_ws/src/install/chatter_lab/share/chatter_lab/environment/path.dsv
+[22.828s] -- Installing: /mnt/d/Project/Linux/ROS入门/examples/ros2_ws/src/install/chatter_lab/share/chatter_lab/local_setup.bash
+[22.873s] -- Installing: /mnt/d/Project/Linux/ROS入门/examples/ros2_ws/src/install/chatter_lab/share/chatter_lab/local_setup.sh
+[22.921s] -- Installing: /mnt/d/Project/Linux/ROS入门/examples/ros2_ws/src/install/chatter_lab/share/chatter_lab/local_setup.zsh
+[22.969s] -- Installing: /mnt/d/Project/Linux/ROS入门/examples/ros2_ws/src/install/chatter_lab/share/chatter_lab/local_setup.dsv
+[23.021s] -- Installing: /mnt/d/Project/Linux/ROS入门/examples/ros2_ws/src/install/chatter_lab/share/chatter_lab/package.dsv
+[23.087s] -- Installing: /mnt/d/Project/Linux/ROS入门/examples/ros2_ws/src/install/chatter_lab/share/ament_index/resource_index/packages/chatter_lab
+[23.158s] -- Installing: /mnt/d/Project/Linux/ROS入门/examples/ros2_ws/src/install/chatter_lab/share/chatter_lab/cmake/chatter_labConfig.cmake
+[23.207s] -- Installing: /mnt/d/Project/Linux/ROS入门/examples/ros2_ws/src/install/chatter_lab/share/chatter_lab/cmake/chatter_labConfig-version.cmake
+[23.255s] -- Installing: /mnt/d/Project/Linux/ROS入门/examples/ros2_ws/src/install/chatter_lab/share/chatter_lab/package.xml
+[23.305s] Invoked command in '/mnt/d/Project/Linux/ROS入门/examples/ros2_ws/src/build/chatter_lab' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /mnt/d/Project/Linux/ROS入门/examples/ros2_ws/src/build/chatter_lab

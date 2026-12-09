@@ -1,0 +1,9 @@
+/mnt/d/Project/Linux/ROS入门/examples/ros2_ws/src/build/mobile_lab/CMakeFiles/uninstall.dir
+/mnt/d/Project/Linux/ROS入门/examples/ros2_ws/src/build/mobile_lab/CMakeFiles/mobile_lab_uninstall.dir
+/mnt/d/Project/Linux/ROS入门/examples/ros2_ws/src/build/mobile_lab/CMakeFiles/test.dir
+/mnt/d/Project/Linux/ROS入门/examples/ros2_ws/src/build/mobile_lab/CMakeFiles/edit_cache.dir
+/mnt/d/Project/Linux/ROS入门/examples/ros2_ws/src/build/mobile_lab/CMakeFiles/rebuild_cache.dir
+/mnt/d/Project/Linux/ROS入门/examples/ros2_ws/src/build/mobile_lab/CMakeFiles/list_install_components.dir
+/mnt/d/Project/Linux/ROS入门/examples/ros2_ws/src/build/mobile_lab/CMakeFiles/install.dir
+/mnt/d/Project/Linux/ROS入门/examples/ros2_ws/src/build/mobile_lab/CMakeFiles/install/local.dir
+/mnt/d/Project/Linux/ROS入门/examples/ros2_ws/src/build/mobile_lab/CMakeFiles/install/strip.dir
