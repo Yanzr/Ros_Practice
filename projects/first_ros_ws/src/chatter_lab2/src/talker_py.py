@@ -9,7 +9,7 @@ class Talker(Node):
         super().__init__('lab_talker_py')
         self.publisher = self.create_publisher(String, 'lab_chatter', 10)
         self.count = 0
-        self.timer = self.create_timer(1.0, self.send_message)
+        self.timer = self.create_timer(0.1, self.send_message)
 
     def send_message(self):
         message = String()
